@@ -1,0 +1,11 @@
+com\deportes\servicios\ServicioCliente$1.class
+com\deportes\servicios\ServicioCliente.class
+com\deportes\model\Reserva.class
+com\deportes\servicios\ServicioEntrenador.class
+com\deportes\servicios\ServicioEntrenador$1.class
+com\deportes\servicios\ServicioNotificaciones.class
+com\deportes\config\RabbitMQConfig.class
+com\deportes\servicios\ServicioFacturacion.class
+com\deportes\servicios\ServicioFacturacion$1.class
+com\deportes\servicios\ServicioReportes$1.class
+com\deportes\servicios\ServicioReportes.class
